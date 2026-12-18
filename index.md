@@ -135,6 +135,7 @@ Both codes are public and documented in refereed papers.
 
 ### First-author
 
+1. **Tejada Arevalo R.** et al., [*Equations of State of Methane and Ammonia for Planetary Interior Modeling*](https://arxiv.org/abs/2612.04477), Submitted to AAS Journals, *arXiv:2612.04477* (2026).
 1. **Tejada Arevalo R.** et al., [*ORCHARD: A General Planetary Evolution Code*](https://arxiv.org/abs/2604.24845), *ApJ* 1010 (2026).
 1. **Tejada Arevalo R.** et al., [*Sub-Neptune Memories I: Implications of Inefficient Mantle Cooling and Silicate Rain*](https://iopscience.iop.org/article/10.3847/1538-4357/ae5483), *ApJ* 1001 (2026).
 1. **Tejada Arevalo R.**, [*Different Inhomogeneous Evolutionary Histories for Uranus and Neptune*](https://iopscience.iop.org/article/10.3847/2041-8213/adf3a5), *ApJL* 989 (2025).
